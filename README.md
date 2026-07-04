@@ -43,7 +43,7 @@ library(parcxl)
 # Export all sheets as individual workbooks into the target directory
 export_sheets(
   input_xlsx = "your_own_multi_sheet_file.xlsx",
-  output_dir    = "output_directory"
+  output_dir = "output_directory"
 )
 
 # The output directory will look like:
