@@ -10,7 +10,7 @@ By operating directly on the underlying XML streams and ZIP archives without spr
 
 ### Key Features
 - **Formula Stripping:** Removes formulas from cell elements while keeping the latest evaluated calculated values and cell formatting (styles) intact.
-- **Workbook Deconstruction:** Splits multi-sheet workbooks into standalone single-sheet Excel files instantly, enabling parallel chunk processing downstream.
+- **Workbook Deconstruction:** Splits multi-sheet workbooks into standalone single-sheet Excel files instantly.
 - **Minimal-Dependencies:** Built on `xml2` and `zip`. No requirement for GUI-based office software.
 - **Streamlined Architecture:** Discards embedded objects (such as images, charts) to guarantee maximum performance and data integrity.
 
