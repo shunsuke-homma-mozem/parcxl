@@ -1,5 +1,8 @@
 # parcxl <a href="https://CRAN.R-project.org/package=parcxl"><img src="https://www.r-pkg.org/badges/version/parcxl" align="right" alt="CRAN status badge" /></a>
 
+[![CRAN status](https://www.r-pkg.org/badges/version/parcxl)](https://CRAN.R-project.org/package=parcxl)
+[![CRAN Downloads](https://cranlogs.r-pkg.org/badges/last-month/parcxl)](https://CRAN.R-project.org/package=parcxl)
+
 **parcxl** is a minimal-dependency R package designed to strip cell formulas and deconstruct multi-sheet workbooks from standard Excel (`.xlsx`) files. 
 
 By operating directly on the underlying XML streams and ZIP archives without spreadsheet representation objects in memory, `parcxl` offers a fast, memory-safe solution for production data pipelines.
