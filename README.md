@@ -29,10 +29,9 @@ install.packages("parcxl")
 ```r
 library(parcxl)
 
-# Replace "your_own_file.xlsx" with your actual file path
 remove_formula(
-  input_file  = "your_own_file.xlsx",
-  output_file = "output.xlsx"
+  input_xlsx  = "your_own_file.xlsx",
+  output_xlsx = "output.xlsx"
 )
 ```
 
@@ -43,8 +42,8 @@ library(parcxl)
 
 # Export all sheets as individual workbooks into the target directory
 export_sheets(
-  input_file = "your_own_multi_sheet_file.xlsx",
-  out_dir    = "output_directory"
+  input_xlsx = "your_own_multi_sheet_file.xlsx",
+  output_dir    = "output_directory"
 )
 
 # The output directory will look like:
