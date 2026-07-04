@@ -24,7 +24,7 @@ install.packages("parcxl")
 
 ## Quick Start
 
-### 1. Stripping Formulas While Preserving Values & Styles
+### 1. Stripping Formulas While Preserving Values
 
 ```r
 library(parcxl)
