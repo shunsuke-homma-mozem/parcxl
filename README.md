@@ -30,7 +30,7 @@ install.packages("parcxl")
 library(parcxl)
 
 # Replace "your_own_file.xlsx" with your actual file path
-strip_formulas(
+remove_formula(
   input_file  = "your_own_file.xlsx",
   output_file = "output.xlsx"
 )
